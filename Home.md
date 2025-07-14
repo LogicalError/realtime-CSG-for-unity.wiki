@@ -15,7 +15,7 @@
 ### Can I use RealtimeCSG to edit other meshes?
 - No. RealtimeCSG is intended to work with its own brushes, which generates its own output mesh. It cannot be used for that purpose.
 
-Is there a build of the native binary for my OS distro?
+### Is there a build of the native binary for my OS distro?
 - RealtimeCSG currently only supports Windows x64 and MacOS
 
 ### Can I have access to the native C++ code?
