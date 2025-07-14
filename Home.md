@@ -7,6 +7,10 @@
 A level editor for Unity 3D.
 
 
+### Will Realtime-CSG work with [plugin] at runtime?
+Realtime-CSG generates meshes in the editor, at runtime these are replaced by MeshRenderers. If your plugin works with MeshRenderers, it should work with Realtime CSG.
+
+
 ### Does Realtime-CSG Support runtime?
 Sadly no, but please keep an eye on Chisel, which is a new level editor in development which will work at runtime.
 
