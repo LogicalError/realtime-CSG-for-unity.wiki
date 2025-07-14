@@ -1,6 +1,7 @@
-Welcome to the realtime-CSG wiki!
+# Welcome to the realtime-CSG wiki!
 
-Frequently asked questions:
+
+## Frequently asked questions:
 
 What is Realtime-CSG?
 - A level editor for Unity 3D.
