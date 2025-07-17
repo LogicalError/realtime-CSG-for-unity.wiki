@@ -1,5 +1,3 @@
-# Frequently asked questions:
-
 ### What is Realtime-CSG?
 A level editor for Unity 3D.
 
