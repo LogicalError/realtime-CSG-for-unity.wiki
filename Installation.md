@@ -6,16 +6,19 @@ In the Assets/ or Packages/ folder of your project, in the command line, use the
 
 ```git clone https://github.com/LogicalError/realtime-CSG-for-unity.git RealtimeCSG```
 
+
 ### Manual Download
 
 [Download this repo](https://github.com/LogicalError/realtime-CSG-for-unity/archive/refs/heads/master.zip)
 
 Copy the folder in the downloaded zip to anywhere in your Assets/ folder, or to the Packages/ folder.
 
+
 Rename the downloaded folder to RealtimeCSG
 
 
 ### Unity Package Manager (UPM)
+
 
 Open up the package manager in Window/Package Manager
 
